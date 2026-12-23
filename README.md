@@ -1,0 +1,37 @@
+# rex-utils
+
+Small Lua scripts for [Rex](https://www.superlogical.com/rex/docs). One file per script, load only what you use.
+
+| Script | Action | What it does |
+|---|---|---|
+| `bg.lua` | `bg` | Runs a command in a new window without leaving the current one. The window keeps its output until you close it. |
+
+## Setup
+
+```sh
+git clone https://github.com/luiz0451/rex-utils.git ~/.config/rex/rex-utils
+```
+
+Add to `~/.config/rex/init.lua`:
+
+```lua
+package.path = os.getenv("HOME") .. "/.config/rex/rex-utils/?.lua;" .. package.path
+
+require("bg").setup()
+-- require("bg").setup({ key = "alt+cmd+b" }) -- optional shortcut
+```
+
+Then validate and reload:
+
+```sh
+rex config check
+rex config reload
+```
+
+## Usage
+
+```sh
+rex do bg cmd="npm test"
+```
+
+Without `cmd`, Rex prompts for the command.
