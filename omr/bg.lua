@@ -1,4 +1,4 @@
--- rex-bg: run a command in a background window that keeps its output until you close it
+-- omr.bg: run a command in a background window that keeps its output until you close it
 local M = {}
 
 local function working_dir(block_id)
