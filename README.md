@@ -1,4 +1,4 @@
-# rex-utils
+# oh-my-rex
 
 Small Lua scripts for [Rex](https://www.superlogical.com/rex/docs). One file per script, load only what you use.
 
@@ -9,13 +9,13 @@ Small Lua scripts for [Rex](https://www.superlogical.com/rex/docs). One file per
 ## Setup
 
 ```sh
-git clone https://github.com/luiz0451/rex-utils.git ~/.config/rex/rex-utils
+git clone https://github.com/luiz0451/oh-my-rex.git ~/.config/rex/oh-my-rex
 ```
 
 Add to `~/.config/rex/init.lua`:
 
 ```lua
-package.path = os.getenv("HOME") .. "/.config/rex/rex-utils/?.lua;" .. package.path
+package.path = os.getenv("HOME") .. "/.config/rex/oh-my-rex/?.lua;" .. package.path
 
 require("bg").setup()
 -- require("bg").setup({ key = "alt+cmd+b" }) -- optional shortcut
